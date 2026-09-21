@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+backend/.env
+data/runtime_store.json
+*.log
+.DS_Store

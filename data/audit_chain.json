@@ -1,0 +1,29 @@
+{
+  "application": "Bhu-Drishti",
+  "version": "1.0",
+  "updated_at": "2026-09-09T07:46:44.176508+00:00",
+  "chain": [
+    {
+      "index": 0,
+      "timestamp": "2026-09-09T07:46:44.175506+00:00",
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "events": [
+        {
+          "event_id": "GENESIS",
+          "timestamp": "2026-09-09T07:46:44.175506+00:00",
+          "khasra_no": "SYSTEM",
+          "action": "LEDGER_INITIALIZED",
+          "actor": "SYSTEM",
+          "role": "SYSTEM",
+          "severity": "INFO",
+          "details": {
+            "message": "Bhu-Drishti audit ledger initialized"
+          }
+        }
+      ],
+      "merkle_root": "12c19ac5f89a4913c27e857ec0ae01204a1cf96b43ce021fe36e06653870ad95",
+      "nonce": 0,
+      "hash": "ae42f0be69220aee69813970871791f361442fb8ec7f41fc5f713efb5b60df69"
+    }
+  ]
+}
